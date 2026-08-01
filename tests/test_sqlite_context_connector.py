@@ -33,6 +33,7 @@ ROUTE_CHECK_ADD = "check://host/check/command/add"
 ROUTE_CHECKS_RECENT = "check://host/checks/query/recent"
 ROUTE_LOGS_RECENT = "log://host/logs/query/recent"
 ROUTE_LOG_WRITE = "log://host/daily/command/write"
+ROUTE_DOCTOR = "data://host/doctor/query/report"
 
 ALL_ROUTES = {
     ROUTE_DATASETS_LIST,
@@ -46,6 +47,7 @@ ALL_ROUTES = {
     ROUTE_CHECKS_RECENT,
     ROUTE_LOGS_RECENT,
     ROUTE_LOG_WRITE,
+    ROUTE_DOCTOR,
 }
 
 

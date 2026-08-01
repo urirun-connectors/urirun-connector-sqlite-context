@@ -16,6 +16,7 @@
     "check://host/checks/query/recent",
     "data://host/dataset/command/create",
     "data://host/datasets/query/list",
+    "data://host/doctor/query/report",
     "data://host/record/command/upsert",
     "data://host/records/query/search",
     "data://host/sql/query/read-only",

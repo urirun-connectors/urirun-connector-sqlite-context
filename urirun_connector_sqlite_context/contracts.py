@@ -116,4 +116,12 @@ CONTRACTS: dict[str, Contract] = {
                    "result": {"ok": True, "connector": "sqlite-context", "type": "host-db",
                               "log": {"id": "log_x", "stream": "daily", "event": "test.event",
                                       "created_at": "2026-06-27T10:36:44Z", "detail": {"msg": "hi"}}}},)),
+
+    "data://host/doctor/query/report": Contract(
+        version="v1", effect="query", inp={},
+        out={"ok": "const:true", "connector": "const:sqlite-context",
+             "version": "str", "status": "const:ready"},
+        examples=({"payload": {},
+                   "result": {"ok": True, "connector": "sqlite-context",
+                              "version": "0.1.0", "status": "ready"}},)),
 }
