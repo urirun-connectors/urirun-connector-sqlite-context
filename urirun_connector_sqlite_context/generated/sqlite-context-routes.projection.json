@@ -1,0 +1,158 @@
+{
+  "authority": "catalog_only_no_execution_grant",
+  "entries": [
+    {
+      "content_sha256": "sha256:d39f1a5d084624aab152849125da472d28eb79fb52a76e021f3851fb095ede0c",
+      "effects": [
+        "write"
+      ],
+      "id": "artifact://host/artifact/command/register",
+      "scheme": "artifact",
+      "source_id": "SQLITE_CONTEXT_ROUTES",
+      "source_kind": "connector",
+      "source_path": "urirun_connector_sqlite_context/connector.manifest.json",
+      "uri": "artifact://host/artifact/command/register"
+    },
+    {
+      "content_sha256": "sha256:d39f1a5d084624aab152849125da472d28eb79fb52a76e021f3851fb095ede0c",
+      "effects": [
+        "read"
+      ],
+      "id": "artifact://host/artifacts/query/list",
+      "scheme": "artifact",
+      "source_id": "SQLITE_CONTEXT_ROUTES",
+      "source_kind": "connector",
+      "source_path": "urirun_connector_sqlite_context/connector.manifest.json",
+      "uri": "artifact://host/artifacts/query/list"
+    },
+    {
+      "content_sha256": "sha256:d39f1a5d084624aab152849125da472d28eb79fb52a76e021f3851fb095ede0c",
+      "effects": [
+        "write"
+      ],
+      "id": "check://host/check/command/add",
+      "scheme": "check",
+      "source_id": "SQLITE_CONTEXT_ROUTES",
+      "source_kind": "connector",
+      "source_path": "urirun_connector_sqlite_context/connector.manifest.json",
+      "uri": "check://host/check/command/add"
+    },
+    {
+      "content_sha256": "sha256:d39f1a5d084624aab152849125da472d28eb79fb52a76e021f3851fb095ede0c",
+      "effects": [
+        "read"
+      ],
+      "id": "check://host/checks/query/recent",
+      "scheme": "check",
+      "source_id": "SQLITE_CONTEXT_ROUTES",
+      "source_kind": "connector",
+      "source_path": "urirun_connector_sqlite_context/connector.manifest.json",
+      "uri": "check://host/checks/query/recent"
+    },
+    {
+      "content_sha256": "sha256:d39f1a5d084624aab152849125da472d28eb79fb52a76e021f3851fb095ede0c",
+      "effects": [
+        "write"
+      ],
+      "id": "data://host/dataset/command/create",
+      "scheme": "data",
+      "source_id": "SQLITE_CONTEXT_ROUTES",
+      "source_kind": "connector",
+      "source_path": "urirun_connector_sqlite_context/connector.manifest.json",
+      "uri": "data://host/dataset/command/create"
+    },
+    {
+      "content_sha256": "sha256:d39f1a5d084624aab152849125da472d28eb79fb52a76e021f3851fb095ede0c",
+      "effects": [
+        "read"
+      ],
+      "id": "data://host/datasets/query/list",
+      "scheme": "data",
+      "source_id": "SQLITE_CONTEXT_ROUTES",
+      "source_kind": "connector",
+      "source_path": "urirun_connector_sqlite_context/connector.manifest.json",
+      "uri": "data://host/datasets/query/list"
+    },
+    {
+      "content_sha256": "sha256:d39f1a5d084624aab152849125da472d28eb79fb52a76e021f3851fb095ede0c",
+      "effects": [
+        "read"
+      ],
+      "id": "data://host/doctor/query/report",
+      "scheme": "data",
+      "source_id": "SQLITE_CONTEXT_ROUTES",
+      "source_kind": "connector",
+      "source_path": "urirun_connector_sqlite_context/connector.manifest.json",
+      "uri": "data://host/doctor/query/report"
+    },
+    {
+      "content_sha256": "sha256:d39f1a5d084624aab152849125da472d28eb79fb52a76e021f3851fb095ede0c",
+      "effects": [
+        "write"
+      ],
+      "id": "data://host/record/command/upsert",
+      "scheme": "data",
+      "source_id": "SQLITE_CONTEXT_ROUTES",
+      "source_kind": "connector",
+      "source_path": "urirun_connector_sqlite_context/connector.manifest.json",
+      "uri": "data://host/record/command/upsert"
+    },
+    {
+      "content_sha256": "sha256:d39f1a5d084624aab152849125da472d28eb79fb52a76e021f3851fb095ede0c",
+      "effects": [
+        "read"
+      ],
+      "id": "data://host/records/query/search",
+      "scheme": "data",
+      "source_id": "SQLITE_CONTEXT_ROUTES",
+      "source_kind": "connector",
+      "source_path": "urirun_connector_sqlite_context/connector.manifest.json",
+      "uri": "data://host/records/query/search"
+    },
+    {
+      "content_sha256": "sha256:d39f1a5d084624aab152849125da472d28eb79fb52a76e021f3851fb095ede0c",
+      "effects": [
+        "read"
+      ],
+      "id": "data://host/sql/query/read-only",
+      "scheme": "data",
+      "source_id": "SQLITE_CONTEXT_ROUTES",
+      "source_kind": "connector",
+      "source_path": "urirun_connector_sqlite_context/connector.manifest.json",
+      "uri": "data://host/sql/query/read-only"
+    },
+    {
+      "content_sha256": "sha256:d39f1a5d084624aab152849125da472d28eb79fb52a76e021f3851fb095ede0c",
+      "effects": [
+        "write"
+      ],
+      "id": "log://host/daily/command/write",
+      "scheme": "log",
+      "source_id": "SQLITE_CONTEXT_ROUTES",
+      "source_kind": "connector",
+      "source_path": "urirun_connector_sqlite_context/connector.manifest.json",
+      "uri": "log://host/daily/command/write"
+    },
+    {
+      "content_sha256": "sha256:d39f1a5d084624aab152849125da472d28eb79fb52a76e021f3851fb095ede0c",
+      "effects": [
+        "read"
+      ],
+      "id": "log://host/logs/query/recent",
+      "scheme": "log",
+      "source_id": "SQLITE_CONTEXT_ROUTES",
+      "source_kind": "connector",
+      "source_path": "urirun_connector_sqlite_context/connector.manifest.json",
+      "uri": "log://host/logs/query/recent"
+    }
+  ],
+  "entry_count": 12,
+  "generated_by": "wellmanifest-registry/0.1.0",
+  "grants_execution_authority": false,
+  "projection_id": "SQLITE_CONTEXT_ROUTES_V1",
+  "schema": "wellmanifest.registry/projection/v1",
+  "source_dsl": "urirun_connector_sqlite_context/connector.registry.policy",
+  "spec_sha256": "sha256:d293cce22d40a41bf95da1df3ef2be21a8e9524bcf473e7a4c1a733a1d632bc8",
+  "target_schema": "wellmanifest.registry/connectors/v1",
+  "ttl": null
+}

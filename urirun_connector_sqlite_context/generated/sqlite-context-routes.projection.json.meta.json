@@ -1,0 +1,23 @@
+{
+  "artifactSha256": "sha256:43c27259a235c79ec8a7096795a270ab2426eaa8138863e75631ab13c379b9cf",
+  "entryCount": 12,
+  "extraArtifacts": [
+    {
+      "artifactSha256": "sha256:29cb4a0e24fc7dfe384b919f61da4c5dcd123d6ab7c157a84d6c6bd6adce77d4",
+      "format": "toon@1",
+      "path": "urirun_connector_sqlite_context/generated/sqlite-context-routes.toon"
+    }
+  ],
+  "generator": {
+    "name": "wellmanifest-registry",
+    "version": "0.1.0"
+  },
+  "projectionId": "SQLITE_CONTEXT_ROUTES_V1",
+  "schema": "wellmanifest.registry/sidecar/v1",
+  "semanticSha256": "sha256:b5e7dc31c9ac56ff6580c9e6d563d02abf9e52a56dce6c2ba8eb81dad60621c9",
+  "source": "urirun_connector_sqlite_context/connector.registry.policy",
+  "specSha256": "sha256:d293cce22d40a41bf95da1df3ef2be21a8e9524bcf473e7a4c1a733a1d632bc8",
+  "target": "urirun_connector_sqlite_context/generated/sqlite-context-routes.projection.json",
+  "targetFormat": "repo-json@1",
+  "targetSchema": "wellmanifest.registry/connectors/v1"
+}

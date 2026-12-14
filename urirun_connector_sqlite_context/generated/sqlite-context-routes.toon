@@ -1,0 +1,14 @@
+# wellmanifest.registry/toon@1 projection=SQLITE_CONTEXT_ROUTES_V1 schema=wellmanifest.registry/connectors/v1
+entries[12]{id,uri,source_kind,effects}:
+  artifact://host/artifact/command/register,artifact://host/artifact/command/register,connector,write
+  artifact://host/artifacts/query/list,artifact://host/artifacts/query/list,connector,read
+  check://host/check/command/add,check://host/check/command/add,connector,write
+  check://host/checks/query/recent,check://host/checks/query/recent,connector,read
+  data://host/dataset/command/create,data://host/dataset/command/create,connector,write
+  data://host/datasets/query/list,data://host/datasets/query/list,connector,read
+  data://host/doctor/query/report,data://host/doctor/query/report,connector,read
+  data://host/record/command/upsert,data://host/record/command/upsert,connector,write
+  data://host/records/query/search,data://host/records/query/search,connector,read
+  data://host/sql/query/read-only,data://host/sql/query/read-only,connector,read
+  log://host/daily/command/write,log://host/daily/command/write,connector,write
+  log://host/logs/query/recent,log://host/logs/query/recent,connector,read
